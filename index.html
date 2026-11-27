@@ -47,12 +47,12 @@
   <h2>Dati salvati sul dispositivo</h2>
   <p>Tracce GPS, ritrovamenti (specie, note, coordinate), foto allegate, tag, diario meteo,
   impostazioni e mappe offline (MBTiles) sono salvati <strong>solo localmente</strong>
-  nell'archiviazione privata dell'app. Restano finché non li elimini: puoi cancellare singole
+  nell'archiviazione privata dell'app (fa eccezione il salvataggio completo descritto sotto). Restano finché non li elimini: puoi cancellare singole
   tracce o ritrovamenti, oppure usare <strong>«Elimina tutti i dati»</strong> nelle
   Impostazioni. Il backup automatico di Android è <strong>disattivato</strong>: i dati escono
   dal dispositivo solo se li <strong>esporti tu</strong> (GPX/ZIP/condivisione). Nota: i file
   GPX esportati contengono le coordinate della traccia e dei ritrovamenti e le eventuali foto
-  allegate — condividili con attenzione. <strong>Salvataggio completo (dalla 3.16):</strong> per non perdere tutto se il telefono si rompe o viene ripristinato, l'app scrive una copia di uscite, ritrovamenti, zone, diario meteo e previsioni (senza le foto) nella cartella <strong>Documenti/FTL</strong> del telefono. Il file <strong>resta sul dispositivo</strong>, non viene inviato a nessuno e contiene le coordinate dei tuoi posti: è fuori dall'archiviazione privata dell'app, quindi resta anche se disinstalli l'app. Puoi spegnerlo in Impostazioni › Dati; «Elimina tutti i dati» cancella anche questi file; quelli lasciati da un'installazione precedente vanno tolti a mano dalla cartella.</p>
+  allegate — condividili con attenzione. <strong>Salvataggio completo (dalla 3.16, su Android 13 e successivi):</strong> per non perdere tutto se il telefono si rompe o viene ripristinato, l'app scrive una copia di uscite, ritrovamenti e note, zone, diario meteo e previsioni (senza le foto) nella cartella <strong>Documenti/FTL</strong> del telefono. È acceso dall'inizio: scrive dopo ogni cambio delle uscite e una volta al giorno, e tiene gli ultimi tre file. Il file <strong>resta sul dispositivo</strong> e contiene le coordinate dei tuoi posti. L'app non lo invia a nessuno, ma la cartella Documenti è condivisa: altre app con accesso ai file, o una sincronizzazione cloud del telefono, possono leggerlo. È fuori dall'archiviazione privata dell'app, quindi resta anche se disinstalli l'app. Puoi spegnerlo in Impostazioni › Dati; i file già scritti restano. Un'uscita cancellata resta nei file dei giorni precedenti finché non vengono sostituiti. «Elimina tutti i dati» cancella i file che l'app ricorda di aver scritto in quella cartella; le copie che hai salvato altrove e i file lasciati da un'installazione precedente vanno tolti a mano.</p>
 
   <h3>Posizione (GPS), anche in background</h3>
   <p>L'app raccoglie la tua posizione per registrare le tracce, mostrarti sulla mappa e
@@ -168,7 +168,8 @@
   <h2>Conservazione e cancellazione</h2>
   <p>I dati restano sul dispositivo finché non li elimini dall'app («Elimina tutti i dati» in
   Impostazioni, oppure eliminazione puntuale di tracce e ritrovamenti) o disinstalli
-  l'applicazione.</p>
+  l'applicazione. Fa eccezione il salvataggio in Documenti/FTL: resta sul telefono anche dopo
+  la disinstallazione, va cancellato a mano oppure con «Elimina tutti i dati» prima di disinstallare.</p>
 
   <h2>Minori</h2>
   <p>L'app non è destinata a minori di 13 anni e non raccoglie consapevolmente i loro dati.</p>
@@ -208,7 +209,7 @@
   (per-item deletion or "Delete all data" in Settings). Android auto-backup is
   <strong>disabled</strong>: data leaves the device only if <strong>you export it</strong>
   (GPX/ZIP/share). Exported GPX files contain track/finding coordinates and any attached
-  photos — share them carefully. <strong>Full backup (from 3.16):</strong> so that a broken or reset phone does not lose everything, the app writes a copy of outings, finds, zones, weather diary and forecasts (no photos) to the phone's <strong>Documents/FTL</strong> folder. The file <strong>stays on the device</strong>, is sent to no one and contains the coordinates of your spots: it is outside the app's private storage, so it remains if you uninstall the app. You can turn it off in Settings › Data; "Delete all data" removes these files too; files left by a previous installation must be removed by hand from the folder.</p>
+  photos — share them carefully. <strong>Full backup (from 3.16, on Android 13 and later):</strong> so that a broken or reset phone does not lose everything, the app writes a copy of outings, finds and notes, zones, weather diary and forecasts (no photos) to the phone's <strong>Documents/FTL</strong> folder. It is on from the start: it writes after every change to the outings and once a day, and keeps the last three files. The file <strong>stays on the device</strong> and contains the coordinates of your spots. The app sends it to no one, but Documents is a shared folder: other apps with file access, or a cloud sync on the phone, can read it. It is outside the app's private storage, so it remains if you uninstall the app. You can turn it off in Settings › Data; files already written remain. A deleted outing stays in the files of the previous days until they are replaced. "Delete all data" removes the files the app remembers writing to that folder; copies you saved elsewhere and files left by a previous installation must be removed by hand.</p>
   <p><strong>Location (incl. background):</strong> collected to record routes and mark
   findings; background collection happens <strong>only during an active tracking session you
   start</strong>, via a foreground service with a visible notification. Tracks are stored
@@ -283,7 +284,8 @@
   feed (which receives no data). You can turn this off at any time; when disabled, no requests
   are made while the app is closed.</p>
   <p><strong>Retention &amp; your rights (GDPR):</strong> data stays on your device until you
-  delete it in the app or uninstall. Access, portability (GPX/ZIP export) and erasure (in-app
+  delete it in the app or uninstall. Exception: the backup in Documents/FTL stays on the phone
+  after uninstalling; delete it by hand, or use "Delete all data" before uninstalling. Access, portability (GPX/ZIP export) and erasure (in-app
   deletion) are self-service; the controller keeps no copy of your data.</p>
   <p><strong>Children:</strong> not intended for children under 13.</p>
   <p><strong>Foraging note:</strong> the app records your trips and grants no harvesting
