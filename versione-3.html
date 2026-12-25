@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FTL (Funghi Tracker Logger)</title>
+  <style>
+    :root { --green: #8eaa36; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; color: #222; max-width: 760px; margin: 0 auto; padding: 24px;
+      background: #fafaf7;
+    }
+    h1 { color: var(--green); border-bottom: 3px solid var(--green); padding-bottom: 8px; }
+    h2 { color: #5f7224; margin-top: 1.8em; }
+    h3 { margin-top: 1.2em; }
+    a { color: var(--green); }
+    .muted { color: #666; font-size: 0.9em; }
+    .summary { background: #f0f4e0; border-left: 4px solid var(--green); padding: 12px 16px; border-radius: 6px; }
+    hr { border: none; border-top: 1px solid #ddd; margin: 2.5em 0; }
+    code { background: #eee; padding: 1px 5px; border-radius: 4px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+    th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f0f4e0; }
+    .tablewrap { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>Informativa sulla Privacy — FTL</h1>
+  <p class="muted">Funghi Tracker Logger · Ultimo aggiornamento: 20 dicembre 2026</p>
+  <p class="muted"><strong>Testo per le versioni dell'app fino alla 3.29.</strong> Dalla 4.0 vale <a href="./">la pagina attuale</a>.<br>
+  <strong>Text for app versions up to 3.29.</strong> From 4.0 on, see <a href="./">the current page</a>.</p>
+
+  <p>FTL (Funghi Tracker Logger) è un'applicazione per il tracciamento GPS delle escursioni di
+  raccolta di funghi e tartufi. Questa informativa descrive quali dati l'app tratta e come.</p>
+  <p>Titolare del trattamento: <strong>Isaac Pitasi</strong> — contatto:
+  <a href="mailto:isaac.pitasi@gmail.com">isaac.pitasi@gmail.com</a></p>
+
+  <div class="summary">
+    <strong>In sintesi:</strong> tracce GPS, ritrovamenti, foto e impostazioni restano
+    <strong>sul tuo dispositivo</strong>: non esiste alcun server FTL, nessun account e nessun
+    cloud dell'app. Per fornire alcune funzioni (meteo, mappe, nomi dei luoghi) l'app invia
+    <strong>le coordinate necessarie</strong> ai servizi esterni elencati sotto.
+    <strong>Non vendiamo</strong> e <strong>non cediamo</strong> i tuoi dati; l'app
+    <strong>non contiene pubblicità</strong> né SDK di analytics.
+  </div>
+
+  <h2>Dati salvati sul dispositivo</h2>
+  <p>Tracce GPS, ritrovamenti (specie, note, coordinate), foto allegate, tag, diario meteo,
+  impostazioni e mappe offline (MBTiles) sono salvati <strong>solo localmente</strong>
+  nell'archiviazione privata dell'app (fa eccezione il salvataggio completo descritto sotto). Restano finché non li elimini: puoi cancellare singole
+  tracce o ritrovamenti, oppure usare <strong>«Elimina tutti i dati»</strong> nelle
+  Impostazioni. Il backup automatico di Android è <strong>disattivato</strong>: i dati escono
+  dal dispositivo solo se li <strong>esporti tu</strong> (GPX/ZIP/condivisione). Nota: i file
+  GPX esportati contengono le coordinate della traccia e dei ritrovamenti e le eventuali foto
+  allegate — condividili con attenzione. <strong>Salvataggio completo (dalla 3.16, su Android 13 e successivi):</strong> per non perdere tutto se il telefono si rompe o viene ripristinato, l'app scrive una copia di uscite, ritrovamenti e note, zone, diario meteo e previsioni (senza le foto) nella cartella <strong>Documenti/FTL</strong> del telefono. È acceso dall'inizio: scrive dopo ogni cambio delle uscite e una volta al giorno, e tiene gli ultimi tre file. Il file <strong>resta sul dispositivo</strong> e contiene le coordinate dei tuoi posti. L'app non lo invia a nessuno, ma la cartella Documenti è condivisa: altre app con accesso ai file, o una sincronizzazione cloud del telefono, possono leggerlo. È fuori dall'archiviazione privata dell'app, quindi resta anche se disinstalli l'app. Puoi spegnerlo in Impostazioni › Dati; i file già scritti restano. Un'uscita cancellata resta nei file dei giorni precedenti finché non vengono sostituiti. «Elimina tutti i dati» cancella i file che l'app ricorda di aver scritto in quella cartella; le copie che hai salvato altrove e i file lasciati da un'installazione precedente vanno tolti a mano.</p>
+
+  <h3>Posizione (GPS), anche in background</h3>
+  <p>L'app raccoglie la tua posizione per registrare le tracce, mostrarti sulla mappa e
+  contrassegnare i ritrovamenti. La raccolta <strong>in background</strong> (a schermo spento o
+  app ridotta) avviene <strong>solo durante una sessione di tracciamento attiva avviata da
+  te</strong>, tramite un servizio in primo piano con notifica visibile. Le tracce sono salvate
+  <strong>localmente</strong>.</p>
+
+  <h3>Foto</h3>
+  <p>Se scegli di allegare foto ai ritrovamenti, l'app usa la fotocamera (permesso
+  <em>Fotocamera</em>) oppure il selettore file di sistema. Le immagini sono salvate
+  <strong>localmente</strong> e non vengono caricate su alcun server.</p>
+
+  <h2>Trasmissioni di rete (quali dati escono e verso chi)</h2>
+  <p>Per funzionare, alcune feature contattano servizi esterni. Vengono trasmessi solo i dati
+  minimi indicati; nessun identificativo pubblicitario. Tutte le connessioni sono su HTTPS.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Servizio</th><th>Scopo</th><th>Dati inviati</th></tr>
+    <tr><td><strong>OpenStreetMap Nominatim</strong><br /><code>nominatim.openstreetmap.org</code></td>
+        <td>Nome del luogo dalle coordinate e ricerca località</td>
+        <td>Coordinate o testo cercato</td></tr>
+    <tr><td><strong>Open-Meteo</strong><br /><code>api.open-meteo.com</code><br /><code>archive-api.open-meteo.com</code></td>
+        <td>Meteo attuale, previsioni a 16 giorni, storico recente e archivio climatico (ERA5, fino a
+        12 anni) della posizione e delle zone preferite; quota altimetrica; stato del terreno (umidità
+        del suolo, evapotraspirazione), usati per stimare le nascite. Con lo strato «Meteo previsto»
+        della mappa (spento di default), le previsioni orarie su una griglia di punti. Nella bussola «Dove conviene» della navigazione, quando la apri, la quota di quattro punti a 200 m attorno alla tua posizione, per capire da che parte guarda il versante.
+        Senza chiave né account</td>
+        <td>Coordinate della posizione o delle zone richieste (e la loro quota); per lo strato «Meteo
+        previsto», i punti di una griglia fissa sull'Italia e, da vicino, di una griglia attorno al
+        centro della mappa visualizzata; con la bussola «Dove conviene» aperta, quattro punti a 200 m attorno alla tua posizione (solo mentre è aperta, al massimo una richiesta ogni cinque minuti)</td></tr>
+    <tr><td><strong>Meteoalarm</strong><br /><code>feeds.meteoalarm.org</code></td>
+        <td>Allerte meteo ufficiali italiane, per regione (feed nazionale di EUMETNET / Protezione Civile)</td>
+        <td>Nessun dato: il feed è unico per tutta l'Italia, il filtro per regione avviene sul dispositivo</td></tr>
+    <tr><td><strong>iNaturalist</strong><br /><code>api.inaturalist.org</code><br /><em>solo se attivi «Segnalazioni della comunità» (disattivato di default)</em></td>
+        <td>Segnalazioni pubbliche di funghi vicino alle zone preferite (mostrati solo conteggi e nomi)</td>
+        <td>Coordinate delle zone preferite <strong>arrotondate a ~1 km</strong> e raggio di ricerca</td></tr>
+    <tr><td><strong>iNaturalist</strong><br /><code>api.inaturalist.org</code><br /><em>strato «Nascite in Italia» della mappa (si spegne dal pannello Strati)</em></td>
+        <td>Dove sono state osservate di recente specie di funghi o tartufi in Italia: una macchia da
+        lontano, i singoli punti da vicino (mostrati solo nomi e date)</td>
+        <td>Le richieste delle immagini della macchia (l'operatore vede l'area e l'indirizzo IP); da
+        vicino, il riquadro dell'area di mappa visualizzata</td></tr>
+    <tr><td><strong>Dipartimento della Protezione Civile — radar</strong><br /><code>radar-api.protezionecivile.it</code><br /><em>file su Amazon S3 (<code>s3.eu-south-1.amazonaws.com</code>)</em></td>
+        <td>Pioggia misurata dal radar e nuvole dal satellite per lo strato «Meteo e pioggia» della
+        mappa (spento di default); una volta al giorno la pioggia caduta il giorno prima sulle zone
+        preferite (fino a 30 giorni indietro col Wi-Fi, 7 con la rete mobile), usata nei verdetti e
+        negli avvisi al posto della pioggia del modello nei giorni già chiusi (si spegne da
+        Impostazioni › Dati meteo). I calcoli sulle zone avvengono sul dispositivo</td>
+        <td>Nessuna coordinata: solo il tipo di immagine e l'orario richiesto (il servizio vede
+        l'indirizzo IP)</td></tr>
+    <tr><td><strong>Overpass API</strong><br /><code>overpass-api.de</code></td>
+        <td>Aree di ricerca vicine alle zone preferite (cime, boschi, località)</td>
+        <td>Coordinate della zona con raggio di ricerca</td></tr>
+    <tr><td><strong>Copernicus / Agenzia Europea dell'Ambiente</strong><br /><code>image.discomap.eea.europa.eu</code></td>
+        <td>Tipo di bosco (latifoglie, conifere, misto, prato) di ogni zona preferita, letto una volta
+        quando la zona viene seguita (e su «Rileggi la carta»)</td>
+        <td>Coordinate della zona e un riquadro di ~400 m attorno</td></tr>
+    <tr><td><strong>Carte forestali regionali</strong> e <strong>ISPRA, Carta della Natura</strong><br />
+        <code>geoportale.regione.lazio.it</code>, <code>cartografia.servizirl.it</code>,
+        <code>servizigis.regione.emilia-romagna.it</code>, <code>geoservices.csi.it</code>,
+        <code>sdi.isprambiente.it</code></td>
+        <td>Albero dominante del bosco della zona preferita (faggeta, castagneto, querceto…), letto una
+        volta, solo per la regione in cui si trova la zona</td>
+        <td>Coordinate della zona</td></tr>
+    <tr><td><strong>Tile OpenStreetMap / OpenTopoMap</strong></td>
+        <td>Visualizzazione delle mappe online</td>
+        <td>Richieste di tile: l'operatore vede l'area visualizzata e l'indirizzo IP</td></tr>
+    <tr><td><strong>OpenFreeMap</strong> e <strong>Mapterhorn</strong><br /><code>tiles.openfreemap.org</code>, <code>tiles.mapterhorn.com</code></td>
+        <td>Mappa 3D della pagina di registrazione: la mappa, il rilievo e le linee di livello (calcolate sul dispositivo dai dati di quota)</td>
+        <td>Richieste di tile: l'operatore vede l'area visualizzata e l'indirizzo IP</td></tr>
+    <tr><td><strong>Internet Archive</strong><br /><code>archive.org</code></td>
+        <td>Download delle mappe offline (MBTiles) per regione</td>
+        <td>Solo il nome della regione richiesta</td></tr>
+    <tr><td><strong>Google Play</strong></td>
+        <td>Verifica della disponibilità di aggiornamenti dell'app</td>
+        <td>Gestito dai Google Play services</td></tr>
+  </table>
+  </div>
+
+  <h3>Controllo meteo in background (notifiche smart) — opt-in</h3>
+  <p>Se attivi le <strong>notifiche smart</strong> nelle Impostazioni (disattivate di default),
+  l'app controlla periodicamente (circa ogni 2 ore) il meteo delle tue <strong>zone preferite
+  anche quando l'app è chiusa</strong>: le coordinate di quelle zone vengono inviate a
+  Open-Meteo, e viene scaricato il feed nazionale delle allerte di Meteoalarm (che non riceve
+  alcun dato). Puoi disattivare la funzione in qualsiasi momento dallo stesso interruttore;
+  con le notifiche disattivate nessuna richiesta parte ad app chiusa.</p>
+
+  <h3>Invio volontario degli esiti delle previsioni — facoltativo</h3>
+  <p>Dalle Impostazioni puoi creare un file con gli esiti che hai dato agli avvisi
+  (Niente/Pochi/Tanti), i 👍/👎 sulle categorie di notifica, le statistiche di accuratezza
+  calcolate sul tuo telefono e le tue impostazioni delle notifiche, e decidere <strong>tu</strong>
+  se e a chi inviarlo, tramite il menu di condivisione di Android.
+  <strong>L'app non invia nulla da sola.</strong> Il file <strong>non contiene coordinate, i nomi
+  delle tue zone, tracce, ritrovamenti, foto né il diario meteo</strong>: le località compaiono solo
+  come «zona 1, zona 2…». Prima di condividere vedi un'anteprima con l'elenco di cosa contiene e
+  cosa no. Se scegli di inviarlo a <a href="mailto:isaac.pitasi@gmail.com">isaac.pitasi@gmail.com</a>,
+  i dati sono usati <strong>solo</strong> per migliorare il modello previsionale, non vengono ceduti
+  a terzi, e puoi chiederne la cancellazione scrivendo allo stesso indirizzo.</p>
+
+  <p class="muted">I servizi elencati sono titolari autonomi per i log dei propri server; si
+  applicano le loro informative:
+  <a href="https://open-meteo.com/en/terms">Open-Meteo</a>,
+  <a href="https://meteoalarm.org/">Meteoalarm</a>,
+  <a href="https://www.inaturalist.org/pages/privacy">iNaturalist</a>,
+  <a href="https://www.protezionecivile.gov.it/it/note-legali/">Protezione Civile</a>,
+  <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSMF/Nominatim</a>,
+  <a href="https://archive.org/about/terms.php">Internet Archive</a>,
+  <a href="https://policies.google.com/privacy">Google Play</a>.</p>
+
+  <h2>Permessi richiesti</h2>
+  <p>Posizione (precisa, approssimata e in background), fotocamera, notifiche e servizio in
+  primo piano (per il tracciamento e gli avvisi), accesso a Internet (meteo/mappe). Ogni
+  permesso è usato solo per la funzione corrispondente e può essere revocato dalle impostazioni
+  Android.</p>
+
+  <h2>Conservazione e cancellazione</h2>
+  <p>I dati restano sul dispositivo finché non li elimini dall'app («Elimina tutti i dati» in
+  Impostazioni, oppure eliminazione puntuale di tracce e ritrovamenti) o disinstalli
+  l'applicazione. Fa eccezione il salvataggio in Documenti/FTL: resta sul telefono anche dopo
+  la disinstallazione, va cancellato a mano oppure con «Elimina tutti i dati» prima di disinstallare.</p>
+
+  <h2>Minori</h2>
+  <p>L'app non è destinata a minori di 13 anni e non raccoglie consapevolmente i loro dati.</p>
+
+  <h2>I tuoi diritti (GDPR)</h2>
+  <p>I dati risiedono sul tuo dispositivo e ne hai il pieno controllo diretto: accesso (in
+  app), portabilità (export GPX/ZIP), cancellazione (eliminazione in app). Il titolare non
+  conserva copie dei tuoi dati. Per qualsiasi richiesta:
+  <a href="mailto:isaac.pitasi@gmail.com">isaac.pitasi@gmail.com</a>.</p>
+
+  <h2>Nota sulla raccolta di funghi e tartufi</h2>
+  <p>L'app è uno strumento di registrazione e <strong>non fornisce alcuna autorizzazione alla
+  raccolta</strong>: la raccolta di funghi e tartufi è regolata da leggi nazionali e regionali
+  (in Italia, tra le altre, la L. 752/1985 e le normative regionali su permessi, quantità e
+  aree). Verifica sempre le regole locali.</p>
+
+  <h2>Modifiche</h2>
+  <p>Eventuali aggiornamenti a questa informativa saranno pubblicati a questo indirizzo con la
+  relativa data di revisione.</p>
+
+  <hr />
+
+  <h1>Privacy Policy — FTL (English)</h1>
+  <p class="muted">Last updated: December 20, 2026</p>
+  <p>FTL (Funghi Tracker Logger) is a GPS tracking app for mushroom and truffle foraging.
+  Data controller: <strong>Isaac Pitasi</strong> —
+  <a href="mailto:isaac.pitasi@gmail.com">isaac.pitasi@gmail.com</a>.</p>
+  <div class="summary">
+    Your GPS tracks, findings, photos and settings stay <strong>on your device</strong>: there
+    is no FTL server, no account and no app cloud. To provide some features (weather, maps,
+    place names) the app sends <strong>the necessary coordinates</strong> to the external
+    services listed below. We <strong>do not sell or share</strong> your data; no ads, no
+    analytics SDKs.
+  </div>
+  <p><strong>Data on your device:</strong> GPS tracks, findings, attached photos, tags,
+  weather diary, settings and offline maps are stored locally only, until you delete them
+  (per-item deletion or "Delete all data" in Settings). Android auto-backup is
+  <strong>disabled</strong>: data leaves the device only if <strong>you export it</strong>
+  (GPX/ZIP/share). Exported GPX files contain track/finding coordinates and any attached
+  photos — share them carefully. <strong>Full backup (from 3.16, on Android 13 and later):</strong> so that a broken or reset phone does not lose everything, the app writes a copy of outings, finds and notes, zones, weather diary and forecasts (no photos) to the phone's <strong>Documents/FTL</strong> folder. It is on from the start: it writes after every change to the outings and once a day, and keeps the last three files. The file <strong>stays on the device</strong> and contains the coordinates of your spots. The app sends it to no one, but Documents is a shared folder: other apps with file access, or a cloud sync on the phone, can read it. It is outside the app's private storage, so it remains if you uninstall the app. You can turn it off in Settings › Data; files already written remain. A deleted outing stays in the files of the previous days until they are replaced. "Delete all data" removes the files the app remembers writing to that folder; copies you saved elsewhere and files left by a previous installation must be removed by hand.</p>
+  <p><strong>Location (incl. background):</strong> collected to record routes and mark
+  findings; background collection happens <strong>only during an active tracking session you
+  start</strong>, via a foreground service with a visible notification. Tracks are stored
+  locally.</p>
+  <p><strong>Photos:</strong> accessed only if you attach a photo to a finding (camera or
+  system file picker); stored locally, never uploaded.</p>
+  <p><strong>Network transmissions</strong> (minimum data only, over HTTPS, no advertising
+  identifiers):</p>
+  <ul>
+    <li><strong>OpenStreetMap Nominatim</strong> — place names from coordinates and location
+    search; receives coordinates or your search text.</li>
+    <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>,
+    <code>archive-api.open-meteo.com</code>) — current weather, 16-day forecast, recent history and
+    the climate archive (ERA5, up to 12 years) of your position and favourite areas; elevation;
+    soil state (soil moisture, evapotranspiration), used to estimate fruiting. With the map layer
+    “Weather forecast” (off by default), hourly forecasts on a grid of points. When you open the “Where to go” compass while tracking, the elevation of four points 200 m around your position, to tell which way the slope faces.
+    No key, no account; receives coordinates (and their elevation); for the “Weather forecast”
+    layer, the points of a fixed grid over Italy and, when zoomed in, of a grid around the centre
+    of the map you are viewing; with the “Where to go” compass open, four points 200 m around your position (only while it is open, at most one request every five minutes).</li>
+    <li><strong>Meteoalarm</strong> (<code>feeds.meteoalarm.org</code>) — official Italian weather
+    alerts by region (national EUMETNET / Civil Protection feed); receives no data: the feed is
+    nationwide and the region filter runs on the device.</li>
+    <li><strong>iNaturalist</strong> (<code>api.inaturalist.org</code>) — <strong>only if you enable
+    “Community sightings”</strong> (off by default) — public mushroom sightings near your favourite
+    areas (counts and names only); receives the areas' coordinates <strong>rounded to ~1 km</strong>
+    and the search radius.</li>
+    <li><strong>iNaturalist</strong> (<code>api.inaturalist.org</code>) — map layer “Fruiting
+    across Italy” (can be turned off in the Layers panel) — where mushroom or truffle species were
+    recently observed in Italy: a heat map from afar, single points up close (names and dates only);
+    the operator sees the heat-map image requests (area and IP address) and, up close, the bounding
+    box of the map you are viewing.</li>
+    <li><strong>Italian Civil Protection Department — radar</strong>
+    (<code>radar-api.protezionecivile.it</code>; files on Amazon S3,
+    <code>s3.eu-south-1.amazonaws.com</code>) — rain measured by radar and satellite clouds for the
+    map layer “Weather and rain” (off by default); once a day, the rain that fell the day before on
+    your favourite areas (up to 30 days back on Wi-Fi, 7 on mobile data), used in verdicts and
+    alerts instead of the model's rain for days already over (can be switched off in Settings ›
+    Weather data). The calculations on your areas run on the device. Receives
+    <strong>no coordinates</strong>: only the image type and the requested time (the service sees
+    your IP address).</li>
+    <li><strong>Overpass API</strong> — nearby search areas around favourite zones; receives
+    zone coordinates.</li>
+    <li><strong>Copernicus / European Environment Agency</strong> (image.discomap.eea.europa.eu) —
+    forest type of each favourite zone (broadleaf, coniferous, mixed, grassland), read once when the
+    zone is followed; receives the zone coordinates and a ~400 m box around them.</li>
+    <li><strong>Regional forest maps</strong> (Lazio, Lombardia, Emilia-Romagna, Piemonte geoportals)
+    and <strong>ISPRA Carta della Natura</strong> — dominant tree of the zone's forest, read once, only
+    for the region the zone is in; receive the zone coordinates.</li>
+    <li><strong>OpenStreetMap / OpenTopoMap tiles</strong> — online map display; tile servers
+    see the viewed area and your IP address.</li>
+    <li><strong>OpenFreeMap (tiles.openfreemap.org) and Mapterhorn (tiles.mapterhorn.com)</strong> — the 3D
+    map of the recording page: map, relief and contour lines (computed on the device from the elevation
+    data); tile servers see the viewed area and your IP address.</li>
+    <li><strong>Internet Archive (archive.org)</strong> — offline map (MBTiles) downloads;
+    receives only the region name.</li>
+    <li><strong>Google Play</strong> — in-app update check, handled by Google Play services.</li>
+
+  <h3>Voluntary sharing of forecast results — optional</h3>
+  <p>From Settings you can create a file with the results you gave to alerts (Nothing/A few/Lots),
+  your 👍/👎 on notification categories, the accuracy statistics computed on your phone and your
+  notification settings, then decide <strong>yourself</strong> whether and to whom to send it,
+  through the Android share menu. <strong>The app never sends anything on its own.</strong> The file
+  contains <strong>no coordinates, no names of your spots, no tracks, findings, photos or weather
+  diary</strong>: places appear only as &ldquo;area 1, area 2&hellip;&rdquo;. You see a preview
+  listing what is and is not included before sharing. If you choose to send it to
+  <a href="mailto:isaac.pitasi@gmail.com">isaac.pitasi@gmail.com</a>, the data is used
+  <strong>only</strong> to improve the forecasting model, is not passed on to third parties, and you
+  can ask for its deletion by writing to the same address.</p>
+
+  </ul>
+  <p><strong>Background weather checks (smart notifications) — opt-in:</strong> if you enable
+  smart notifications in Settings (off by default), the app periodically (about every 2 hours)
+  checks the weather for your favourite areas <strong>even when the app is closed</strong>,
+  sending those areas' coordinates to Open-Meteo and downloading the nationwide Meteoalarm alerts
+  feed (which receives no data). You can turn this off at any time; when disabled, no requests
+  are made while the app is closed.</p>
+  <p><strong>Retention &amp; your rights (GDPR):</strong> data stays on your device until you
+  delete it in the app or uninstall. Exception: the backup in Documents/FTL stays on the phone
+  after uninstalling; delete it by hand, or use "Delete all data" before uninstalling. Access, portability (GPX/ZIP export) and erasure (in-app
+  deletion) are self-service; the controller keeps no copy of your data.</p>
+  <p><strong>Children:</strong> not intended for children under 13.</p>
+  <p><strong>Foraging note:</strong> the app records your trips and grants no harvesting
+  authorization; mushroom and truffle picking is regulated by national and regional laws —
+  always check local rules.</p>
+  <p><strong>Contact:</strong> isaac.pitasi@gmail.com</p>
+</body>
+</html>
