@@ -28,7 +28,7 @@
 </head>
 <body>
   <h1>Informativa sulla Privacy — FTL</h1>
-  <p class="muted">Funghi Tracker Logger · Ultimo aggiornamento: 25 dicembre 2026</p>
+  <p class="muted">Funghi Tracker Logger · Ultimo aggiornamento: 26 dicembre 2026</p>
   <p class="muted">Vale dalla versione 4.0 dell'app. Hai ancora una versione 3? <a href="versione-3.html">Ecco il testo che la riguarda</a>.</p>
 
   <p>FTL (Funghi Tracker Logger) è un'applicazione per il tracciamento GPS delle escursioni di
@@ -79,9 +79,9 @@
     <tr><td><strong>Open-Meteo</strong><br /><code>api.open-meteo.com</code><br /><code>archive-api.open-meteo.com</code></td>
         <td>Meteo attuale, previsioni a 16 giorni, storico recente e archivio climatico (ERA5, fino a
         12 anni) della posizione e delle zone preferite; quota altimetrica; stato del terreno (umidità
-        del suolo, evapotraspirazione), usati per stimare le nascite. Se sulla mappa scegli di vedere il meteo (spento all'inizio), le previsioni orarie su una griglia di punti. Durante l'uscita, se chiedi di essere portato «Dove conviene cercare», la quota di quattro punti a 200 m attorno alla tua posizione, per capire da che parte guarda il versante. Quando segui una zona o apri «Dove cercare», la quota di alcuni punti lì attorno.
+        del suolo, evapotraspirazione), usati per stimare le nascite. Se sulla mappa scegli di vedere il meteo (spento all'inizio), le previsioni orarie su una griglia di punti. Durante l'uscita, se chiedi di essere portato «Dove conviene cercare», la quota di quattro punti a 200 m attorno alla tua posizione, per capire da che parte guarda il versante. Quando segui una zona o apri «Dove cercare», la quota di alcuni punti lì attorno. Quando sulla mappa apri la scheda di un punto, la quota lì e in quattro punti attorno e le previsioni del posto; quando prepari un giro, la quota lungo la linea.
         Senza chiave né account</td>
-        <td>Coordinate della posizione, delle zone richieste e di alcuni punti lì attorno (e la loro quota); per il meteo e le nascite sulla mappa, i punti di una griglia fissa sull'Italia e, da vicino, di una griglia attorno al centro della mappa visualizzata; con «Dove conviene cercare» scelto, quattro punti a 200 m attorno alla tua posizione (al massimo una richiesta ogni cinque minuti)</td></tr>
+        <td>Coordinate della posizione, delle zone richieste, dei punti che apri sulla mappa, del giro che prepari e di alcuni punti lì attorno (e la loro quota); per il meteo e le nascite sulla mappa, i punti di una griglia fissa sull'Italia e, da vicino, di una griglia attorno al centro della mappa visualizzata; con «Dove conviene cercare» scelto, quattro punti a 200 m attorno alla tua posizione (al massimo una richiesta ogni cinque minuti)</td></tr>
     <tr><td><strong>Meteoalarm</strong><br /><code>feeds.meteoalarm.org</code></td>
         <td>Allerte meteo per regione, del Servizio Meteorologico dell'Aeronautica Militare (feed nazionale di EUMETNET)</td>
         <td>Nessun dato: il feed è unico per tutta l'Italia, il filtro per regione avviene sul dispositivo</td></tr>
@@ -106,18 +106,18 @@
         <td>Tipo di bosco (latifoglie, conifere, misto, prato) di ogni zona preferita, letto una volta
         quando la zona viene seguita (e su «Rileggi la carta»)</td>
         <td>Coordinate della zona e un riquadro di ~400 m attorno</td></tr>
-    <tr><td><strong>Carte forestali regionali</strong> e <strong>ISPRA, Carta della Natura</strong><br />
+    <tr><td><strong>Carte forestali regionali</strong> e <strong>ISPRA, Carta della Natura e Corine Land Cover</strong><br />
         <code>geoportale.regione.lazio.it</code>, <code>cartografia.servizirl.it</code>,
         <code>servizigis.regione.emilia-romagna.it</code>, <code>geoservices.csi.it</code>,
-        <code>sdi.isprambiente.it</code></td>
+        <code>sdi.isprambiente.it</code>, <code>sinacloud.isprambiente.it</code></td>
         <td>Albero dominante del bosco della zona preferita (faggeta, castagneto, querceto…), letto una
-        volta, solo per la regione in cui si trova la zona</td>
+        volta: la carta della regione in cui si trova la zona, o quella nazionale di ISPRA se le altre non rispondono. Se accendi «Che bosco è» sulle mappe (spento all'inizio), ISPRA riceve il riquadro della zona di mappa che guardi; quando apri la scheda di un punto o prepari un giro, anche con «Che bosco è» spento, riceve il riquadro di circa 10 km che li contiene. I boschi letti restano sul telefono.</td>
         <td>Coordinate della zona</td></tr>
     <tr><td><strong>Tile OpenStreetMap / OpenTopoMap</strong></td>
         <td>Visualizzazione delle mappe online</td>
         <td>Richieste di tile: l'operatore vede l'area visualizzata e l'indirizzo IP</td></tr>
     <tr><td><strong>OpenFreeMap</strong> e <strong>Mapterhorn</strong><br /><code>tiles.openfreemap.org</code>, <code>tiles.mapterhorn.com</code></td>
-        <td>Mappa 3D dell'uscita e del film di fine uscita, anche quando lo riguardi dal Diario: la mappa, il rilievo e le linee di livello (calcolate sul dispositivo dai dati di quota). Quando segui una zona, la mappa dei boschi lì attorno (pochi chilometri), per metterla nel bosco più vicino</td>
+        <td>Mappa 3D della pagina Mappa, dell'uscita e del film di fine uscita, anche quando lo riguardi dal Diario: la mappa, il rilievo e le linee di livello (calcolate sul dispositivo dai dati di quota). Quando segui una zona, la mappa dei boschi lì attorno (pochi chilometri), per metterla nel bosco più vicino</td>
         <td>Richieste di tile: l'operatore vede l'area visualizzata e l'indirizzo IP</td></tr>
     <tr><td><strong>Internet Archive</strong><br /><code>archive.org</code></td>
         <td>Download delle mappe offline (MBTiles) per regione</td>
@@ -180,7 +180,7 @@
   <hr />
 
   <h1>Privacy Policy — FTL (English)</h1>
-  <p class="muted">Last updated: December 25, 2026</p>
+  <p class="muted">Last updated: December 26, 2026</p>
   <p class="muted">This text applies from version 4.0 of the app. Still on a version 3? <a href="versione-3.html">Here is the text for it</a>.</p>
   <p>FTL (Funghi Tracker Logger) is a GPS tracking app for mushroom and truffle foraging.
   Data controller: <strong>Isaac Pitasi</strong> —
@@ -212,8 +212,8 @@
     <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>,
     <code>archive-api.open-meteo.com</code>) — current weather, 16-day forecast, recent history and
     the climate archive (ERA5, up to 12 years) of your position and favourite areas; elevation;
-    soil state (soil moisture, evapotranspiration), used to estimate fruiting. If you choose to see the weather on the map (off at first), hourly forecasts on a grid of points. While on an outing, if you ask to be taken to the best place to look, the elevation of four points 200 m around your position, to tell which way the slope faces. When you follow an area or open “Where to look”, the elevation of some points around it.
-    No key, no account; receives coordinates (and their elevation); for the weather and the fruiting map, the points of a fixed grid over Italy and, when zoomed in, of a grid around the centre of the map you are viewing; with the best place to look chosen, four points 200 m around your position (at most one request every five minutes).</li>
+    soil state (soil moisture, evapotranspiration), used to estimate fruiting. If you choose to see the weather on the map (off at first), hourly forecasts on a grid of points. While on an outing, if you ask to be taken to the best place to look, the elevation of four points 200 m around your position, to tell which way the slope faces. When you follow an area or open “Where to look”, the elevation of some points around it. When you open the sheet of a point on the map, the elevation there and at four points around it and the forecast for that place; when you plan a walk, the elevation along the line.
+    No key, no account; receives the coordinates of your position, of the areas, of the points you open on the map and of the walk you plan (and their elevation); for the weather and the fruiting map, the points of a fixed grid over Italy and, when zoomed in, of a grid around the centre of the map you are viewing; with the best place to look chosen, four points 200 m around your position (at most one request every five minutes).</li>
     <li><strong>Meteoalarm</strong> (<code>feeds.meteoalarm.org</code>) — weather warnings by region, from the Italian Air Force Meteorological Service (national EUMETNET feed); receives no data: the feed is
     nationwide and the region filter runs on the device.</li>
     <li><strong>iNaturalist</strong> (<code>api.inaturalist.org</code>) — <strong>only if you turn on “Mushrooms seen by others”</strong> (Settings › For experts; off at first) — public mushroom sightings near your favourite
@@ -235,11 +235,11 @@
     forest type of each favourite zone (broadleaf, coniferous, mixed, grassland), read once when the
     zone is followed; receives the zone coordinates and a ~400 m box around them.</li>
     <li><strong>Regional forest maps</strong> (Lazio, Lombardia, Emilia-Romagna, Piemonte geoportals)
-    and <strong>ISPRA Carta della Natura</strong> — dominant tree of the zone's forest, read once, only
-    for the region the zone is in; receive the zone coordinates.</li>
+    and <strong>ISPRA Carta della Natura and Corine Land Cover</strong> — dominant tree of the zone's forest, read once:
+    the map of the region the zone is in, or the national ISPRA one if the others do not answer; receive the zone coordinates. If you turn on “What kind of wood” on the maps (off at first), ISPRA receives the box of the area you are viewing; when you open the sheet of a point or plan a walk, even with “What kind of wood” off, it receives the box of about 10 km that contains them. The woods it has read stay on the phone.</li>
     <li><strong>OpenStreetMap / OpenTopoMap tiles</strong> — online map display; tile servers
     see the viewed area and your IP address.</li>
-    <li><strong>OpenFreeMap (tiles.openfreemap.org) and Mapterhorn (tiles.mapterhorn.com)</strong> — the 3D map of the outing and of the film at the end of it, also when you play it again from the Diary: map, relief and contour lines (computed on the device from the elevation data). When you follow an area, the map of the woods around it (a few kilometres), to place it in the nearest wood. Tile servers see the area requested and your IP address.</li>
+    <li><strong>OpenFreeMap (tiles.openfreemap.org) and Mapterhorn (tiles.mapterhorn.com)</strong> — the 3D map of the Map page, of the outing and of the film at the end of it, also when you play it again from the Diary: map, relief and contour lines (computed on the device from the elevation data). When you follow an area, the map of the woods around it (a few kilometres), to place it in the nearest wood. Tile servers see the area requested and your IP address.</li>
     <li><strong>Internet Archive (archive.org)</strong> — offline map (MBTiles) downloads;
     receives only the region name.</li>
     <li><strong>Google Play</strong> — in-app update check, handled by Google Play services.</li>
