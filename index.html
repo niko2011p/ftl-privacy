@@ -28,7 +28,7 @@
 </head>
 <body>
   <h1>Informativa sulla Privacy — FTL</h1>
-  <p class="muted">Funghi Tracker Logger · Ultimo aggiornamento: 26 dicembre 2026</p>
+  <p class="muted">Funghi Tracker Logger · Ultimo aggiornamento: 27 dicembre 2026</p>
   <p class="muted">Vale dalla versione 4.0 dell'app. Hai ancora una versione 3? <a href="versione-3.html">Ecco il testo che la riguarda</a>.</p>
 
   <p>FTL (Funghi Tracker Logger) è un'applicazione per il tracciamento GPS delle escursioni di
@@ -51,7 +51,7 @@
   nell'archiviazione privata dell'app (fa eccezione il salvataggio completo descritto sotto). Restano finché non li elimini: puoi cancellare singole
   tracce o ritrovamenti, oppure usare <strong>«Elimina tutti i dati»</strong> nelle
   Impostazioni. Il backup automatico di Android è <strong>disattivato</strong>: i dati escono
-  dal dispositivo solo se li <strong>esporti tu</strong> (GPX/ZIP/condivisione). Nota: i file
+  dal dispositivo solo se li <strong>esporti tu</strong> (GPX/ZIP/condivisione) o se usi la <strong>Squadra</strong> (vedi sotto). Nota: i file
   GPX esportati contengono le coordinate della traccia e dei ritrovamenti e le eventuali foto
   allegate — condividili con attenzione. Il <strong>disegno</strong> di un'uscita che puoi mandare agli amici contiene le specie, quanti ritrovamenti, i chilometri e la durata: il posto non c'è e non si può ricavare. <strong>Salvataggio completo (dalla 3.16, su Android 13 e successivi):</strong> per non perdere tutto se il telefono si rompe o viene ripristinato, l'app scrive una copia di uscite, ritrovamenti e note, zone, diario meteo e previsioni (senza le foto) nella cartella <strong>Documenti/FTL</strong> del telefono. È acceso dall'inizio: scrive dopo ogni cambio delle uscite e una volta al giorno, e tiene gli ultimi tre file. Il file <strong>resta sul dispositivo</strong> e contiene le coordinate dei tuoi posti. L'app non lo invia a nessuno, ma la cartella Documenti è condivisa: altre app con accesso ai file, o una sincronizzazione cloud del telefono, possono leggerlo. È fuori dall'archiviazione privata dell'app, quindi resta anche se disinstalli l'app. Puoi spegnerlo in Impostazioni › Dati; i file già scritti restano. Un'uscita cancellata resta nei file dei giorni precedenti finché non vengono sostituiti. «Elimina tutti i dati» cancella i file che l'app ricorda di aver scritto in quella cartella; le copie che hai salvato altrove e i file lasciati da un'installazione precedente vanno tolti a mano.</p>
 
@@ -100,8 +100,8 @@
         <td>Nessuna coordinata: solo il tipo di immagine e l'orario richiesto (il servizio vede
         l'indirizzo IP)</td></tr>
     <tr><td><strong>Overpass API</strong><br /><code>overpass-api.de</code></td>
-        <td>Aree di ricerca vicine a una zona (cime, boschi, località), quando apri «Dove cercare»</td>
-        <td>Coordinate della zona con raggio di ricerca</td></tr>
+        <td>Aree di ricerca vicine a una zona (cime, boschi, località), quando apri «Dove cercare». Quando prepari un giro sulla Mappa, i sentieri del riquadro che contiene le tappe, per seguirli invece di tirare linee dritte</td>
+        <td>Coordinate della zona con raggio di ricerca; per il giro, il riquadro attorno alle tappe (arrotondato a circa 2 km)</td></tr>
     <tr><td><strong>Copernicus / Agenzia Europea dell'Ambiente</strong><br /><code>image.discomap.eea.europa.eu</code></td>
         <td>Tipo di bosco (latifoglie, conifere, misto, prato) di ogni zona preferita, letto una volta
         quando la zona viene seguita (e su «Rileggi la carta»)</td>
@@ -119,6 +119,9 @@
     <tr><td><strong>OpenFreeMap</strong> e <strong>Mapterhorn</strong><br /><code>tiles.openfreemap.org</code>, <code>tiles.mapterhorn.com</code></td>
         <td>Mappa 3D della pagina Mappa, dell'uscita e del film di fine uscita, anche quando lo riguardi dal Diario: la mappa, il rilievo e le linee di livello (calcolate sul dispositivo dai dati di quota). Quando segui una zona, la mappa dei boschi lì attorno (pochi chilometri), per metterla nel bosco più vicino</td>
         <td>Richieste di tile: l'operatore vede l'area visualizzata e l'indirizzo IP</td></tr>
+    <tr><td><strong>Relay pubblici della rete Nostr</strong> — <strong>solo se crei una squadra o entri in una</strong><br /><code>nos.lol, relay.primal.net, nostr.mom, relay.snort.social, offchain.pub</code></td>
+        <td>Far arrivare ai compagni di squadra, durante un'uscita, dove sei e i messaggi fissi («Torno al parcheggio»…) e, solo se lo accendi, i tuoi ritrovamenti; e a te i loro</td>
+        <td>Messaggi cifrati sul telefono con la chiave della squadra (il codice che vi scambiate): chi gestisce i relay non può leggerli; vede l'indirizzo IP, gli orari e un'etichetta casuale della squadra. Ai relay si chiede di cancellare ogni messaggio dieci minuti dopo la scadenza della squadra (al massimo 8 ore dalla creazione), e della posizione resta solo l'ultima</td></tr>
     <tr><td><strong>Internet Archive</strong><br /><code>archive.org</code></td>
         <td>Download delle mappe offline (MBTiles) per regione</td>
         <td>Solo il nome della regione richiesta</td></tr>
@@ -127,6 +130,10 @@
         <td>Gestito dai Google Play services</td></tr>
   </table>
   </div>
+
+  <h3>Squadra — solo se la usi</h3>
+  <p>Con la <strong>Squadra</strong> (Impostazioni › Squadra, spenta finché non crei una squadra o entri in una con un codice) i compagni vedono <strong>dove sei durante un'uscita</strong>, dall'inizio a «Fine», e i messaggi fissi che mandi; i tuoi <strong>ritrovamenti</strong> solo se accendi «Mostra anche i miei ritrovamenti». Fuori da un'uscita non parte niente, e «Pausa» ferma l'invio quando vuoi. Tutto viene cifrato sul telefono con la chiave contenuta nel codice della squadra: <strong>chiunque abbia il codice può leggere</strong>, quindi dallo solo a chi vuoi; con «Nuovo codice» lasci fuori chi aveva quello vecchio. I messaggi passano da relay pubblici della rete Nostr, gestiti da terzi, che non possono leggerli; ai relay si chiede di cancellarli dieci minuti dopo la scadenza della squadra. Non c'è un nostro server e noi non riceviamo niente. La Squadra non sostituisce il 112.</p>
+  <p><strong>Durata e invito.</strong> Una squadra dura quanto sceglie chi la crea, da 15 minuti a 8 ore al massimo: l'ora della scadenza è scritta nel codice, e a quell'ora i telefoni smettono di mandare e cancellano la squadra; ai relay si chiede di buttare i messaggi entro dieci minuti dalla scadenza. L'invito si può mandare come <strong>link</strong> o far inquadrare come <strong>codice QR</strong>: il link apre una pagina di questo sito (GitHub Pages), e il codice sta dopo il segno <code>#</code>, cioè nella parte dell'indirizzo che il telefono <strong>non manda</strong> al sito; è la pagina, sul tuo telefono, a passarlo all'app. Chi gestisce il sito vede, come per ogni pagina web, l'indirizzo IP di chi la apre. Il codice passa però dall'app con cui lo mandi (WhatsApp, posta…): dallo solo ai compagni. Chi è accanto al compagno può anche leggere il suo QR da dentro l'app («Inquadra il QR del compagno»): la fotocamera serve solo a leggere il codice, sul telefono; le immagini non vengono salvate né inviate.</p>
 
   <h3>Controllo meteo ad app chiusa (avvisi) — solo se li accendi</h3>
   <p>Se accendi gli <strong>avvisi</strong> (spenti all'inizio),
@@ -180,7 +187,7 @@
   <hr />
 
   <h1>Privacy Policy — FTL (English)</h1>
-  <p class="muted">Last updated: December 26, 2026</p>
+  <p class="muted">Last updated: December 27, 2026</p>
   <p class="muted">This text applies from version 4.0 of the app. Still on a version 3? <a href="versione-3.html">Here is the text for it</a>.</p>
   <p>FTL (Funghi Tracker Logger) is a GPS tracking app for mushroom and truffle foraging.
   Data controller: <strong>Isaac Pitasi</strong> —
@@ -196,7 +203,7 @@
   weather diary, settings and offline maps are stored locally only, until you delete them
   (per-item deletion or "Delete all data" in Settings). Android auto-backup is
   <strong>disabled</strong>: data leaves the device only if <strong>you export it</strong>
-  (GPX/ZIP/share). Exported GPX files contain track/finding coordinates and any attached
+  (GPX/ZIP/share) or if you use <strong>Team</strong> (see below). Exported GPX files contain track/finding coordinates and any attached
   photos — share them carefully. The <strong>drawing</strong> of an outing that you can send to friends contains the species, how many finds, the distance and the time: the place is not there and cannot be worked out. <strong>Full backup (from 3.16, on Android 13 and later):</strong> so that a broken or reset phone does not lose everything, the app writes a copy of outings, finds and notes, zones, weather diary and forecasts (no photos) to the phone's <strong>Documents/FTL</strong> folder. It is on from the start: it writes after every change to the outings and once a day, and keeps the last three files. The file <strong>stays on the device</strong> and contains the coordinates of your spots. The app sends it to no one, but Documents is a shared folder: other apps with file access, or a cloud sync on the phone, can read it. It is outside the app's private storage, so it remains if you uninstall the app. You can turn it off in Settings › Data; files already written remain. A deleted outing stays in the files of the previous days until they are replaced. "Delete all data" removes the files the app remembers writing to that folder; copies you saved elsewhere and files left by a previous installation must be removed by hand.</p>
   <p><strong>Location (incl. background):</strong> collected to record routes and mark
   findings; background collection happens <strong>only during an active tracking session you
@@ -230,7 +237,7 @@
     alerts instead of the model's rain for days already over (can be switched off in Settings › For experts › Weather data). The calculations on your areas run on the device. Receives
     <strong>no coordinates</strong>: only the image type and the requested time (the service sees
     your IP address).</li>
-    <li><strong>Overpass API</strong> — nearby places to look (peaks, woods, villages) when you open “Where to look”; receives the coordinates of the area.</li>
+    <li><strong>Overpass API</strong> — nearby places to look (peaks, woods, villages) when you open “Where to look”; receives the coordinates of the area. When you plan a walk on the Map, the paths in the box that contains its stops, so the walk follows them; receives that box (rounded to about 2 km).</li>
     <li><strong>Copernicus / European Environment Agency</strong> (image.discomap.eea.europa.eu) —
     forest type of each favourite zone (broadleaf, coniferous, mixed, grassland), read once when the
     zone is followed; receives the zone coordinates and a ~400 m box around them.</li>
@@ -242,6 +249,7 @@
     <li><strong>OpenFreeMap (tiles.openfreemap.org) and Mapterhorn (tiles.mapterhorn.com)</strong> — the 3D map of the Map page, of the outing and of the film at the end of it, also when you play it again from the Diary: map, relief and contour lines (computed on the device from the elevation data). When you follow an area, the map of the woods around it (a few kilometres), to place it in the nearest wood. Tile servers see the area requested and your IP address.</li>
     <li><strong>Internet Archive (archive.org)</strong> — offline map (MBTiles) downloads;
     receives only the region name.</li>
+    <li><strong>Public Nostr relays</strong> (nos.lol, relay.primal.net, nostr.mom, relay.snort.social, offchain.pub) — <strong>only if you create or join a team</strong>. During an outing they carry to your teammates where you are, the fixed messages (“Back to the car park”…) and, only if you turn it on, your finds; and theirs to you. Messages are encrypted on the phone with the team key (the code you exchange): relay operators cannot read them; they see the IP address, the times and a random label of the team. Relays are asked to delete every message ten minutes after the team expires (8 hours after its creation at most), and only the last position is kept.</li>
     <li><strong>Google Play</strong> — in-app update check, handled by Google Play services.</li>
   </ul>
   <p><strong>Weather checks with the app closed (alerts) — only if you turn them on:</strong> if you turn on alerts (off at first), the app periodically (about every 2 hours)
@@ -249,6 +257,9 @@
   sending those areas' coordinates to Open-Meteo and downloading the nationwide Meteoalarm alerts
   feed (which receives no data). You can turn this off at any time; when disabled, no requests
   are made while the app is closed.</p>
+  <p><strong>Team — only if you use it:</strong> With <strong>Team</strong> (Settings › Team, off until you create a team or join one with a code) your teammates see <strong>where you are during an outing</strong>, from the start to “Finish”, and the fixed messages you send; your <strong>finds</strong> only if you turn on “Show my finds too”. Nothing is sent outside an outing, and “Pause” stops it whenever you like. Everything is encrypted on the phone with the key held in the team code: <strong>anyone who has the code can read</strong>, so give it only to people you choose; “New code” leaves out whoever had the old one. Messages go through public relays of the Nostr network, run by third parties, which cannot read them; relays are asked to delete them ten minutes after the team expires. We run no server and receive nothing. Team is not a replacement for emergency number 112.</p>
+  <p><strong>Duration and invite.</strong> A team lasts as long as its creator chooses, from 15 minutes to 8 hours at most: the expiry time is written in the code, and at that time the phones stop sending and delete the team; relays are asked to drop the messages within ten minutes of the expiry. The invite can be sent as a <strong>link</strong> or shown as a <strong>QR code</strong>: the link opens a page of this site (GitHub Pages), and the code sits after the <code>#</code> sign, the part of the address the phone does <strong>not send</strong> to the site; the page, on your phone, hands it to the app. The site operator sees, as for any web page, the IP address of whoever opens it. The code does travel through the app you send it with (WhatsApp, e-mail…): give it to your teammates only. Whoever stands next to a teammate can also read their QR from inside the app (“Scan your teammate’s QR”): the camera is used only to read the code, on the phone; the images are neither saved nor sent.</p>
+
   <p><strong>Retention &amp; your rights (GDPR):</strong> data stays on your device until you
   delete it in the app or uninstall. Exception: the backup in Documents/FTL stays on the phone
   after uninstalling; delete it by hand, or use "Delete all data" before uninstalling. Access, portability (GPX/ZIP export) and erasure (in-app
