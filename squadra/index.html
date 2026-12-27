@@ -53,7 +53,9 @@
   el('copy').textContent = t.copy; el('store').textContent = t.store; el('t-note').textContent = t.note; el('t-no').textContent = t.no;
 
   // Il codice sta dopo il #: il telefono non lo manda al sito, lo legge solo questa pagina.
-  var m = /[0-9A-Za-z]{32}/.exec(decodeURIComponent(location.hash.slice(1)).replace(/[-\s]/g, ''));
+  var dopo = location.hash.slice(1);
+  try { dopo = decodeURIComponent(dopo); } catch (e) { /* un % rotto: si legge com'e' */ }
+  var m = /[0-9A-Za-z]{32}/.exec(dopo.replace(/[-\s]/g, ''));
   if (!m) { el('no').hidden = false; return; }
   var code = m[0].toUpperCase();
   var shown = code.match(/.{4}/g).join('-');
