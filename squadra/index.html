@@ -61,10 +61,11 @@
   var shown = code.match(/.{4}/g).join('-');
   el('code').textContent = shown;
   var store = el('store').href;
-  // Su Android: apre FTL se c'e', altrimenti Google Play. Altrove resta il codice da copiare.
+  // Su Android: apre FTL se c'e', altrimenti Google Play. Solo FTL (`package`): un'altra app che si spaccia
+  // per lei non riceve il codice. Altrove resta il codice da copiare.
   var android = /Android/i.test(navigator.userAgent);
   el('open').href = android
-    ? 'intent://squadra?c=' + code + '#Intent;scheme=ftl;S.browser_fallback_url=' + encodeURIComponent(store) + ';end'
+    ? 'intent://squadra?c=' + code + '#Intent;scheme=ftl;package=com.fungotrackerlogger.app;S.browser_fallback_url=' + encodeURIComponent(store) + ';end'
     : 'ftl://squadra?c=' + code;
   el('copy').addEventListener('click', function () {
     var fatto = function () { el('copy').textContent = t.copied; };
